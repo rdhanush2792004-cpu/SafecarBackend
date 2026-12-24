@@ -1,0 +1,5 @@
+﻿uploads/
+runs/
+api_log.txt
+__pycache__/
+*.pyc
